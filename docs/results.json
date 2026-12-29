@@ -1,0 +1,449 @@
+[
+{
+"mean": 53.148842592592594,
+"strategies": [
+{
+"loose": 55.912499999999994,
+"doc": "flex",
+"name": "Opportunist",
+"idx": 55.912499999999994,
+"se": 0.8890974279844556,
+"diff": 2.7636574074074076,
+"jinc": 16.9375,
+"cls": [
+1,
+4,
+11,
+23,
+9
+],
+"opp": [
+2.1,
+3.0,
+3.6,
+0.9,
+3.5,
+3.7
+]
+},
+{
+"loose": 55.3125,
+"doc": "seasia",
+"name": "Southeast Asia",
+"idx": 55.458333333333336,
+"se": 0.978583880274342,
+"diff": 2.3094907407407415,
+"jinc": 16.729166666666668,
+"cls": [
+1,
+5,
+12,
+26,
+4
+],
+"opp": [
+0.3,
+2.8,
+5.5,
+2.9,
+2.6,
+1.0
+]
+},
+{
+"loose": 53.5625,
+"doc": "pincer",
+"name": "Joint pincer on Moscow",
+"idx": 54.958333333333336,
+"se": 0.7862285739806602,
+"diff": 1.809490740740741,
+"jinc": 15.5625,
+"cls": [
+1,
+2,
+16,
+26,
+3
+],
+"opp": [
+0.9,
+2.5,
+2.5,
+0.9,
+2.6,
+1.6
+]
+},
+{
+"loose": 53.75833333333333,
+"doc": "turtle",
+"name": "Coast, then turtle",
+"idx": 54.93333333333334,
+"se": 0.9823983224355979,
+"diff": 1.7844907407407413,
+"jinc": 15.666666666666666,
+"cls": [
+3,
+2,
+15,
+23,
+5
+],
+"opp": [
+3.7,
+-0.9,
+2.0,
+3.0,
+2.1,
+-0.2
+]
+},
+{
+"loose": 55.4625,
+"doc": "russia",
+"name": "Russia push",
+"idx": 54.77708333333334,
+"se": 1.1175336913692915,
+"diff": 1.6282407407407409,
+"jinc": 16.604166666666668,
+"cls": [
+6,
+0,
+9,
+27,
+6
+],
+"opp": [
+1.6,
+2.4,
+0.6,
+0.2,
+2.5,
+1.9
+]
+},
+{
+"loose": 56.104166666666664,
+"doc": "economy",
+"name": "Economy first",
+"idx": 53.72708333333333,
+"se": 1.0661588953416656,
+"diff": 0.5782407407407413,
+"jinc": 15.1875,
+"cls": [
+6,
+3,
+11,
+24,
+4
+],
+"opp": [
+1.3,
+2.1,
+-2.9,
+0.4,
+1.6,
+-0.9
+]
+},
+{
+"loose": 53.68958333333333,
+"doc": "shield",
+"name": "Island shield",
+"idx": 51.679166666666674,
+"se": 1.2438083119725059,
+"diff": -1.469675925925925,
+"jinc": 13.875,
+"cls": [
+7,
+3,
+13,
+20,
+5
+],
+"opp": [
+-1.2,
+-1.2,
+-2.4,
+1.6,
+-2.7,
+-3.1
+]
+},
+{
+"loose": 53.42916666666667,
+"doc": "feint",
+"name": "Threaten America",
+"idx": 50.12083333333334,
+"se": 1.0743106409261602,
+"diff": -3.028009259259259,
+"jinc": 12.541666666666666,
+"cls": [
+5,
+8,
+18,
+15,
+2
+],
+"opp": [
+-3.6,
+-2.7,
+-2.4,
+-3.3,
+-4.0,
+-1.0
+]
+},
+{
+"loose": 51.12708333333333,
+"doc": "decisive",
+"name": "Decisive fleet battle",
+"idx": 46.77291666666667,
+"se": 1.4219309294836657,
+"diff": -6.375925925925927,
+"jinc": 11.416666666666666,
+"cls": [
+17,
+5,
+11,
+14,
+1
+],
+"opp": [
+-5.1,
+-8.0,
+-6.5,
+-6.5,
+-8.2,
+-3.1
+]
+}
+],
+"forks": [
+{
+"label": "Main objective reached",
+"n": 77,
+"d": 0.6506493506493508,
+"se": 0.5394474001492292
+},
+{
+"label": "Losing units fast",
+"n": 108,
+"d": 1.1361111111111113,
+"se": 0.8438356467391869
+},
+{
+"label": "Tokyo exposed",
+"n": 14,
+"d": 1.2500000000000004,
+"se": 1.8785296447949995
+},
+{
+"label": "Advance stalled",
+"n": 10,
+"d": -0.1699999999999992,
+"se": 0.5725285048701847
+},
+{
+"label": "Look-ahead liked another plan",
+"n": 346,
+"d": 0.6369942196531793,
+"se": 0.33222383594757593
+},
+{
+"label": "All cases, leaving the fleet battle",
+"n": 60,
+"d": 4.446666666666667,
+"se": 1.0436801105980718
+},
+{
+"label": "All cases, leaving any other plan",
+"n": 495,
+"d": 0.28727272727272735,
+"se": 0.2789656263948284
+}
+],
+"n": 48,
+"headline": "Japan does better facing Asia than facing the Pacific",
+"lede": "With plans held strictly, the six Asia-facing plans average 5.4 points of Axis share more than the three Pacific-facing ones, and led in 41 of 48 matched sets. Within the Asia group the plans are too close to rank. The early fleet battle is clearly worst.",
+"why": [
+"The first version mostly hid this. Its plans only nudged Japan, so nearly every plan fought the same war and eight of nine landed within 3 points. Held strictly, the spread grew from 5 points to 9, and the plan now explains about 10% of the variation, up from 3%.",
+"Asia pays. India, China and the islands sit within reach of Japan's transports and add income every round. Fleet battles in the Pacific cost expensive ships and win little land. That is my reading of the logs, not a separate test.",
+"No commitment beat staying flexible. Opportunist has the highest average, though its edge over the next five plans is within the noise.",
+"Germany still matters most. Games where Moscow fell averaged 57, and games where it held averaged 44."
+],
+"spreadNote": "Share of the value of Japan's attacks, held strictly, from 16 matched sets.",
+"spread": [
+[
+"Russia push",
+15,
+33,
+20
+],
+[
+"Joint pincer on Moscow",
+15,
+31,
+29
+],
+[
+"Southeast Asia",
+5,
+35,
+27
+],
+[
+"Opportunist",
+10,
+30,
+27
+],
+[
+"Economy first",
+5,
+31,
+30
+],
+[
+"Coast, then turtle",
+2,
+35,
+24
+],
+[
+"Threaten America",
+8,
+21,
+38
+],
+[
+"Island shield",
+10,
+13,
+43
+],
+[
+"Decisive fleet battle",
+10,
+8,
+54
+]
+],
+"method": "432 games: each strategy faced the same 48 random mixes of opponent temperaments and starting seeds, with Japan locked to its plan for up to 12 rounds. The ± is one standard error of the difference from the average plan, so gaps under about 3 points are not meaningful. One ended in a full rulebook win, which needs two enemy capitals; the rest were conceded or judged at the round limit. Grouping plans into Asia-facing and Pacific-facing was done after seeing the results.",
+"forkText": "From the first, loose version. Mostly it did not matter. Switching helped clearly only when Japan was abandoning the fleet battle. The look-ahead also proved a poor judge of when to change plan: it expected gains of about 35 points and the real average was under 1, so it no longer triggers forks.",
+"oppCols": [
+"US defensive",
+"US balanced",
+"US aggressive",
+"Soviets defensive",
+"Soviets balanced",
+"Soviets aggressive"
+],
+"oppText": "Points above or below the average plan, by opponent. Each cell rests on only 11 to 21 games, so read it as a hint. The fleet battle and Threaten America are below average in every column.",
+"domains": [
+{
+"name": "Russia push",
+"text": "Your first idea. Press through Manchuria, Siberia and China to squeeze Moscow from behind."
+},
+{
+"name": "Southeast Asia",
+"text": "Your second. Take India, southern China and the nearby islands."
+},
+{
+"name": "Island shield",
+"text": "Your third. Fleet and aircraft hold the Pacific against the United States."
+},
+{
+"name": "Coast, then turtle",
+"text": "Your fourth. Grab eight coastal and island targets, then dig in and defend."
+},
+{
+"name": "Joint pincer on Moscow",
+"text": "Concentration with an ally. Planes and troops converge on the same capital as Germany. Tests whether two partners on one target beat two separate wars."
+},
+{
+"name": "Economy first",
+"text": "Growth before battle. Take lightly defended income such as the East Indies and Borneo, and avoid risky fights."
+},
+{
+"name": "Decisive fleet battle",
+"text": "Mahan's idea: destroy the enemy fleet and the sea is yours. Tests whether early sea control pays for itself."
+},
+{
+"name": "Threaten America",
+"text": "The indirect approach. Menace Hawaii and Alaska so American money stays home."
+},
+{
+"name": "Opportunist",
+"text": "Flexibility over commitment. No fixed theater; take the best target each turn. The benchmark every real plan should beat."
+}
+],
+"limits": [
+"These results hold against this AI, not against expert players. The AI used for these runs looked one round ahead and did not plan campaigns.",
+"Germany matters more than Japan. Moscow fell in about 69% of games, usually to Germany.",
+"Full wins are rare here because defended island capitals are very hard to take. Games stop when one side concedes: at least 62% share for two rounds, from round 7. In a check of 60 longer games, 2 of 22 conceding sides later pulled ahead.",
+"Simplified: no cargo left at sea between turns, no landing on an ally's carriers, no ferrying on an ally's ships, and retreats are automatic. When you play by hand, battles also run automatically.",
+"The sample was fixed at 48 sets before the strict runs started. Even so, one of the nine plans will look best partly by luck. Only Japan has been tested in bulk. You can pick any faction under New game, but the other plans have not been compared at scale."
+],
+"how": [
+{
+"t": "The game underneath",
+"p": [
+"Territories, connections, unit costs and starting forces follow the current rulebook, including the errata that added Soviet infantry, one US infantry in China and a US destroyer. The original 2012 setup is a switch under New game.",
+"Coastlines come from Natural Earth public-domain data, with Europe enlarged as on the board. A few sea-zone borders touch where the rules do not connect them, so trust the highlighted legal moves over the drawing."
+]
+},
+{
+"t": "What the temperaments change",
+"p": [
+"Aggressive factions accept lower odds, thinner home garrisons and costlier trades. Defensive factions want better odds and keep more at home. Every opponent can also change its strategy each turn in response to the board."
+]
+},
+{
+"t": "Checks behind it",
+"p": [
+"37 automated tests pass, including battle odds against exact math, movement and canal rules, and money adding up on each of about 9,000 turns. The tests caught one real error in how mutual destruction was scored, which was fixed before the main experiment.",
+"Look-ahead search was tested against the same AI without it, and it clearly improved whichever side used it."
+]
+}
+],
+"sources": [
+{
+"t": "Current 1941 rulebook, Renegade Game Studios (PDF)",
+"u": "https://renegadegamestudios.com/content/File%20Storage%20for%20site/Rulebooks/Axis%20Allies/A&A_1941_Rulebook_P3_WEB.pdf"
+},
+{
+"t": "Original 2012 rulebook (PDF)",
+"u": "https://axisandallies.org/wp-content/uploads/2011/12/Axis-Allies-1941.pdf"
+},
+{
+"t": "TripleA map of the 1941 edition, used to check connections and values",
+"u": "https://github.com/triplea-maps/world_war_ii_v6_1941"
+},
+{
+"t": "How the TripleA Hard AI works",
+"u": "https://forums.triplea-game.org/post/820"
+},
+{
+"t": "Online Evolution for Multi-Action Adversarial Games (paper)",
+"u": "https://core.ac.uk/download/84859342.pdf"
+},
+{
+"t": "Portfolio search for strategy games (paper)",
+"u": "https://arxiv.org/pdf/2104.10429.pdf"
+},
+{
+"t": "Player discussion: Thoughts on 1941",
+"u": "https://www.axisandallies.org/forums/topic/22729/thoughts-on-1941"
+},
+{
+"t": "Clausewitz, On War (Project Gutenberg)",
+"u": "https://gutenberg.org/files/1946/1946-h/1946-h.htm"
+},
+{
+"t": "Mahan and Corbett compared (DTIC)",
+"u": "https://apps.dtic.mil/sti/pdfs/ADA509453.pdf"
+}
+]
+}
+]
