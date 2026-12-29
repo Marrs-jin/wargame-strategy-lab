@@ -2,9 +2,61 @@
 
 A strategy simulator I designed and directed, and Claude (Anthropic's AI model) built, as an example of working with an LLM.
 
+**[▶ Try the simulator in your browser](https://marrs-jin.github.io/wargame-strategy-lab/)** · [Browse the demonstrations](#demonstrations)
+
 ## My goal
 
 **To improve my own strategic thinking. To understand why some plans failed while others worked. To simulate an environment that I could not feasibly reconstruct in the real world enough times to get usable data out of.**
+
+## What works on the public site
+
+| Works | Does not work |
+|---|---|
+| The map, playback, battle logs and after-action summaries | Giving orders to Claude in plain words |
+| Browsing and replaying the simulated games | Reviews of a game written by Claude |
+| Running new games. One takes a little while, and a batch of 20 takes several minutes. | |
+| Playing a faction by hand | |
+| The command post's computed options and risks | |
+| Findings, odds drill and strategy brief | |
+
+The two missing features need Claude, which is only available when the page runs inside Claude. Anything saved stays in your own browser.
+
+## Demonstrations
+
+### Map and playback
+Step through a game turn by turn. Arrows show moves, the side panel reports battles and territory changes, and it explains what the computer faction was working toward.
+
+![World map with unit icons beside a turn report](screenshots/1-map.png)
+
+### Command post
+Take over a faction. Here on the public site it lists computed risks. Inside Claude, you can also give orders in plain words and discuss them.
+
+![Command post listing risks next to the map](screenshots/2-command-post.png)
+
+### Play by hand
+Buy units, move, fight and place them yourself, from any turn.
+
+![Buying units while playing the Soviet Union](screenshots/3-by-hand.png)
+
+### Set up a game
+Choose the faction and strategy to test, and how each opponent behaves. The same dice seed and setup give the same game.
+
+![Game setup with faction temperaments](screenshots/4-new-game.png)
+
+### All games
+Filter the simulated games, compare how they ended and open any one on the map.
+
+![Summary of outcomes across many games](screenshots/5-all-games.png)
+
+### Findings
+What the experiments showed, including which ideas improved the computer players and which did not.
+
+![Table comparing Japan's plans](screenshots/6-findings.png)
+
+### Odds drill
+Guess an attacker's chance of winning, then check it.
+
+![Odds drill with attacker and defender units](screenshots/7-odds-drill.png)
 
 ## What I contributed
 
